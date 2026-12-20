@@ -34,11 +34,11 @@ dev = [
     "pytest>=9.2.0",
     "pre-commit>=4.7.0",
     "pytest-cookies>=0.7.0",
-    "tox-uv>=1.39.0",
+    "tox-uv>=1.40.1",
     "deptry>=0.25.1",
     "tomli>=2.5.0",
-    "ty>=1.4.0",
-    "pyyaml>=6.0.4",
+    "ty>=1.5.0",
+    "pyyaml>=6.0.5",
 ]
 
 [tool.uv]
